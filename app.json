@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "ITC Todo",
+    "slug": "itc-todo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/logo/logo-small.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.example.itctodo" },
+    "android": {
+      "package": "com.example.itctodo",
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#000000" }
+    }
+  }
+}
